@@ -1,40 +1,319 @@
-# Foundations of Limit-Centric Mathematics: Defining the Axiomatic Boundaries
+# The Finite-Constructive Continuum and Multidimensional Infinity System
 
-This repository establishes a rigorous mathematical framework grounded strictly in **Constructive Processes** and **Limits**. It re-evaluates several foundational paradoxes of modern mathematics (such as those arising from ZFC set theory). Rather than viewing these paradoxes as profound limitations of human logic or counter-intuitive truths, this framework categorizes them naturally as **Undefined Operations**—mathematically invalid constructs akin to division by zero. 
-
-By clearly formalizing these boundaries, we construct a consistent, contradiction-free mathematical universe. This system strictly prohibits the following three operations by defining them as mathematically invalid.
-
----
-
-## 1. The Rejection of Actual Infinity (Cantor)
-> **Principle: Treating an asymptotic process as a completed, measurable entity is an undefined operation.**
-
-*   **Rationale:** Infinity represents a state of potential growth or a limit (Potential Infinity), not a static, completed domain (Actual Infinity). Tools such as bijective mappings (one-to-one correspondence) used to compare sizes are strictly valid only for finite sets. Applying finite measurement tools to never-ending processes is a categorical error.
-*   **Consequences:** 
-    *   **Infinite Sets:** The concept of an aggregated "infinite set" (e.g., the set of all real numbers) is undefined. However, individual limit values (e.g., √2, π) exist as static truths derived from well-defined rational sequences.
-    *   **Cardinality & Continuum Hypothesis:** The notion of "different sizes of infinity" is based on the false premise of completed infinite sets. Thus, the Continuum Hypothesis is not an unsolved mystery, but a fundamentally undefined question.
-    *   **Density over Bijection:** The statement "there are as many even numbers as natural numbers" is rejected. In this limit-centric framework, we rely on asymptotic natural density, yielding the rigorous conclusion that the proportion of even numbers approaches exactly 1/2.
-
-## 2. The Rejection of Infinite Self-Reference (Gödel & Turing)
-> **Principle: Self-referential propositions that generate paradoxes are not systemic limitations, but ill-formed syntax.**
-
-*   **Rationale:** In standard arithmetic, the operation x/0 does not imply a collapse of mathematics; it is simply declared "undefined." Similarly, propositions constructed to refer to their own provability (Gödel numbering) or algorithms designed to predict and contradict their own halting state (Turing's Halting Problem) violate the hierarchical structure of logic. 
-*   **Consequences:** 
-    *   Gödel's Incompleteness Theorems and Turing's Halting Problem do not prove a fundamental flaw in formal logic. They merely demonstrate what happens when a system is fed an undefined, self-referential input.
-    *   Paradoxes like Russell's Paradox are naturally resolved, as infinite self-containment is treated as an undefined grammatical error within the formal language.
-
-## 3. The Rejection of the Axiom of Choice (Zermelo)
-> **Principle: Mathematical existence without an explicit constructive rule is undefined.**
-
-*   **Rationale:** The Axiom of Choice posits that one can select an element from an infinite collection of sets without an explicit rule or algorithm defining *how* the selection is made. In a strictly process-driven framework, every mathematical truth or object must be derived through a finite, explicit mechanism or its well-defined limit. Non-constructive existence—assuming a result exists from a "God's-eye view" without a definable process—is logically invalid.
-*   **Consequences:** 
-    *   Pathological geometric results, most notably the **Banach-Tarski Paradox** (which claims a solid sphere can be decomposed and reassembled into two identical spheres), are eliminated. These are not counter-intuitive physical or mathematical realities, but rather artifacts of applying the undefined Axiom of Choice to space.
+> **Methodological Note for Readers and Reviewers**  
+> This document presents an alternative foundational framework for mathematics developed without presupposing transfinite cardinals, non-constructive choice principles, or point-set reductionism (Part I: Philosophical Motivation and Defense; Part II: Axiomatic Constitution; Part III: Cross-Disciplinary Impact Map; Part IV: Relative Consistency and Faithfulness over $\mathrm{PA}$). Because this system intentionally diverges from several axioms of classical $\mathrm{ZFC}$ set theory, it is intended to be evaluated on its internal consistency, arithmetic conservativity over $\mathrm{PA}$, and constructive adequacy for core mathematical analysis, rather than by assuming $\mathrm{ZFC}$-specific non-constructive theorems *a priori*.
 
 ---
 
-## Conclusion: The Axiom of Objective Limits
-The singular governing rule of this mathematical universe is as follows:
+## Part I. Core Philosophy of Mathematics and Defense Against Objections
 
-> **All mathematical objects and truths are strictly defined by finite algorithmic rules and the definite Limits they approach. Within these well-defined boundaries, the Law of Excluded Middle holds perfectly (every valid proposition is objectively true or false). Any proposition requiring completed infinities, self-reference, or non-constructive selection is not a paradox—it is simply Undefined.**
+### 1.1 Supreme Philosophical Declarations: How This System Differs from Classical Mathematics
 
-This framework provides a foundation where calculus, geometry, and algebra operate flawlessly, free from the artificial paradoxes introduced by actual infinities and self-referential loops.
+#### [Fundamental Proposition] Paradigm Shift on Infinity and the Continuum
+* **Classical Mathematics ($\mathrm{ZFC}$):** Assumes that a **"completed (actual) infinity"** exists as a finished totality by bypassing limit processes, and reduces continuous geometric figures to **"sets of points."**
+* **Declaration of This System:** Infinity is not a completed entity but an **open-ended process** generated by finite rules, and the continuum (lines, surfaces, solids) is not a set assembled from points.
+
+#### Pillar 1. [Logic and Objects] Conflation of Truth and Construction vs. Two-Tier Separation and Quarantine of Invalidity ($\perp$)
+* **Classical Mathematics ($\mathrm{ZFC}$):** Equates the existence of a proposition's truth value with the existence of a mathematical object, treating uncomputable collections or self-referential limits as genuine numbers and sets.
+* **Declaration of This System:** Strictly separates **"objective truth (True/False)"** of closed arithmetic propositions from the **"construction of manipulable objects."** Only processes whose values and error bounds are finitely determined by pure algorithms qualify as valid objects; self-referential loops or ungrounded infinite regresses that fail to stabilize from base conditions are quarantined as **"invalid ($\perp$),"** not mathematical objects.
+
+#### Pillar 2. [Numbers and Geometry] Point-Set Reductionism vs. Categorical Separation and the Principle of Representation
+* **Classical Mathematics ($\mathrm{ZFC}$):** Defines lines, surfaces, and solids as sets of real coordinates (points), collapsing discrete positional values and continuous geometric magnitudes into a single category.
+* **Declaration of This System:** Separates **"numbers (points)"**—which denote positional values—and **"primitive geometric figures"**—which possess intrinsic measure—into mutually irreducible ontological categories. Dense numerical intervals merely **"represent (correspond to)"** primitive figures rather than constituting them; the count of points and the magnitude of a figure are fundamentally independent.
+
+#### Pillar 3. [Infinity and Size] Bijection Absolutism vs. Category-Specific Intrinsic Size Theory
+* **Classical Mathematics ($\mathrm{ZFC}$):** Defines size solely through **"one-to-one correspondence (bijective rearrangement)"** stripped of position and density, erecting a hierarchy of countable and uncountable transfinite cardinals in which a proper subset equals the whole.
+* **Declaration of This System:** Abolishes the countable/uncountable dichotomy and transfinite cardinals altogether, comparing sizes strictly **within the same ontological category** (cross-category or cross-dimensional size comparisons are category errors, $\perp$). Point sets are compared by **distributional density and cumulative deviation** along the number line, whereas geometric figures of the same dimension are compared solely by the **ratio of their intrinsic measures** (length, area, volume).
+
+#### Pillar 4. [Operations and Probability] Non-Constructive Functions, Choice, and Single-Point Sampling vs. Rule-Based Limits and Interval Probability
+* **Classical Mathematics ($\mathrm{ZFC}$):** Permits arbitrary point-to-point mappings, the rule-free **non-constructive Axiom of Choice**, and the random sampling of **single points of probability $0$** from a continuum.
+* **Declaration of This System:** Continuous functions are **rule-based limit transformations** mapping rational approximation processes to convergent processes, and every selection must be specified by a finite formula. Sampling a single point of probability $0$ is impossible; all valid probabilistic events are defined exclusively over finite discrete choices or **primitive geometric figures (intervals/regions) of positive measure**.
+
+---
+
+### 1.2 Rationale for This Architecture: Core Arguments and Intuitive Models
+
+#### Rationale 1. [Logic and Objects] Why Truth and Construction Are Separated and Diagonalization Is Dismantled
+1. **Asymmetry Between Truth Values and Operational Quantity:** Closed arithmetic statements such as Goldbach's Conjecture possess determinate truth values independent of human proof. Yet for an entity to function as an operational **"number (quantity)"** supporting arithmetic and order comparison, both its rational approximations $q_n$ and its convergence error bounds must be finitely producible at every stage. Expressions whose terms are uncomputable—such as $0.H(1)H(2)\cdots$—or whose convergence rates are uncomputable—such as Chaitin's constant $\Omega$ or limits of Specker sequences—may correspond to collections of propositions in the truth layer, but fail to constitute measurable or manipulable numbers ($\perp$).
+2. **Bifurcated Dismantling of Cantor's Diagonal Argument:** Applying diagonalization to a list $L$ yields only two possible outcomes depending on the nature of $L$:
+   * **Applied to the total list of all program codes:** The diagonal expression collapses into self-execution divergence ($\perp$) at the $k$-th row corresponding to its own code index. Because every other digit is determined while only the single $k$-th entry collapses, an **optical illusion** arises in which a broken expression is mistaken for a complete new real number.
+   * **Applied to a computable sublist of verified effective reals:** The diagonal construction produces a valid new effective real outside $L$, demonstrating only that **"no single algorithm can enumerate all effective reals at once (computational openness)"**—not the existence of a transcendent uncountable cardinal ($2^{\aleph_0}$).
+
+#### Rationale 2. [Numbers and Geometry] Why a Line Segment Is Not a Set of Points, Only Represented by Intervals
+That the cardinality of points and the length of a line segment belong to independent categories is demonstrated by three mathematical phenomena:
+
+1. **Binary Dichotomy of Integer Counts ($0$ or $\infty$) vs. Positive Convergence of Rational Lengths:** The number of points inside a piece is an indivisible integer ($0$ or $\ge 1$). Consequently, in the limit of summing infinitely many symmetric pieces, the total point count can only be $0$ or $\infty$, never a finite positive fraction like $\frac{1}{2}$. Length, by contrast, takes dense rational values, allowing an $\infty \times 0$ limit—such as $n^2$ pieces each of length $\frac{1}{2n^2}$ summing to $\frac{1}{2}$—to converge naturally to a positive magnitude.
+2. **Separation of Point-Capturing Intervals and Complementary Pure Segments Across Both Tiers:**
+   * **In the Truth Layer (Arithmetic Enumeration over $\mathrm{PA}$):** Every effective real is coded by a natural number satisfying the $\Pi^0_2$ predicate $\mathrm{Real}(x)$, so $\mathrm{PA}$ defines an arithmetic (non-algorithmic, $\Delta^0_3$) enumeration $x_1, x_2, \dots$ of all effective real codes in $[0, 1]$ (distinct codes of the same real may repeat a value, which does not affect the estimates below). Enclosing the first $n$ codes $x_1, \dots, x_n$ at stage $n$ within pieces of radius $\varepsilon_n = \frac{1}{2n^2}$ (width $\frac{1}{n^2}$) yields finite unions $A_n$ with $\mu_1(A_n) \le \frac{1}{n} \to 0$, while the complementary segment unions $B_n$ satisfy $\mu_1(B_n) \ge 1 - \frac{1}{n} \to 1$, even though every effective real $x_k$ is permanently expelled from $B_n$ for all $n \ge k$. (Nested-interval or diagonal constructions run on $\{x_k\}$ yield at most a truth-layer cut that depends on a non-algorithmic enumeration; it fails Part II §0.2 and is $\perp$ as a number, consistent with the computational openness of Part II §1.2. Hence no contradiction arises.)
+   * **In the Operational Layer (Pure Algorithmic Covers):** By Part II §1.2, no pure algorithm enumerates all effective reals; nevertheless, for any fixed $\varepsilon > 0$, Kleene's singular cover (Lemma L3(b)) algorithmically generates intervals whose finite partial length sums remain strictly below $\varepsilon$ while capturing every effective real in $[0, 1]$. Its infinite total length, a sum over halting indices, lacks an effective modulus and therefore defines no limit measure by Part II §3.2, yet its complement at every finite stage retains length $> 1 - \varepsilon$.
+
+   Classical set theory ($\mathrm{ZFC}$) invoked **"uncountable uncomputable reals"** to populate the surviving length with points. Separating points and primitive segments into distinct ontological categories accounts for both phenomena without non-constructive entities.
+3. **Degenerate Asymmetry of Bracket Boundaries:** For any $\varepsilon > 0$, the open point-interval $(x-\varepsilon, x+\varepsilon)$ and the closed point-interval $[x-\varepsilon, x+\varepsilon]$ represent the exact same primitive segment. Yet at the degenerate boundary $\varepsilon = 0$, the open formula yields the empty set ($0$ points) while the closed formula yields a singleton ($\{x\}$, $1$ point). Boundary point membership is merely a notational artifact of inequality symbols ($<$ vs. $\le$), not the substance of the segment.
+
+#### Rationale 3. [Infinity and Size] Why Bijection Is Replaced by Density and Measure Rooted in "Bounded Stability vs. Unbounded Divergence"
+1. **Blocking Geometric Distortion from Rearrangement:** Relabeling even numbers to claim they equal all natural numbers in size, or crumpling a $1\mathrm{D}$ curve into bijection with a $2\mathrm{D}$ square (Peano curve), destroys intrinsic **spacing, density, and dimension**. Cross-category and cross-dimensional size comparisons must therefore be ruled out ($\perp$).
+2. **Reinterpreting Limits — Separating Interval Stability (Bounded Oscillation) from True Divergence (Unbounded Escape):** Driven by an emphasis on single-point limits, classical analysis groups stable, bounded oscillations like $0, 1, 0, 1, \dots$—permanently confined inside $[0, 1]$—into the same "divergence" category as sequences escaping to infinity. In an interval-based foundation, limit behavior divides cleanly into three regimes:
+   * **Point Convergence:** Width shrinks to $0$, determining a single effective real.
+   * **Interval Stability (Bounded Oscillation):** Fails to collapse to a single point, yet remains permanently bounded within a finite primitive interval; on macroscopic scales of averages, ratios, and infinite comparisons, it functions as an equilibrium state equivalent to convergence.
+   * **True Divergence (Unbounded Behavior):** Escapes beyond every finite bound—either tending definitely to $+\infty$ or $-\infty$, or oscillating without bound.
+3. **Honest Partial Order Without Ultrafilters ($\Delta$-Rule):** Applying this distinction to the cumulative deviation $\Delta_{AB}(x) = |A \cap [1,x]| - |B \cap [1,x]|$ of subsets of $\mathbb{N}$ yields an intuitive size theory without non-constructive ultrafilters. Comparing odds and evens gives $\Delta(x) = 1, 0, 1, 0, \dots$, which exhibits **interval stability (bounded by constant $1$)**, establishing $|\text{Odds}| = |\text{Evens}|$ on the infinite scale. Translation invariance ($|\mathbb{N}+1| = |\mathbb{N}|$) and strict proper-subset inequalities ($|\text{Evens}| = \frac{1}{2}|\mathbb{N}|$, $|\mathbb{N}| \ll |\mathbb{Q}|$) hold simultaneously, while sets whose $\Delta(x)$ is unbounded without tending definitely to $+\infty$ or $-\infty$ are honestly judged incomparable ($\parallel$) rather than forced into an artificial total order.
+
+#### Rationale 4. [Operations and Probability] Why Effective Analytic/Smooth Function Classes and Interval Probability Suffice
+1. **Full Preservation of Applied Calculus and Isolation of Artificial Pathologies:** Elementary, special, and bump functions used across physics and engineering belong to the classes of "effective analytic functions" and "effective smooth functions ($C^\infty_{\mathrm{eff}}$)," whose power-series bounds or derivative moduli are algorithmically given. These classes are completely closed under differentiation, integration, and irrational evaluation via rational limit transformations alone. Classical theorems that fail in full generality (Myhill's non-computable derivative, Pour-El–Richards wave counterexample) arise only when halting-problem delays are injected, justifying their reformulation as conditional theorems.
+2. **Dissolution of Non-Constructive and Dartboard Paradoxes:** Rejecting rule-free choice eliminates Vitali non-measurable sets and the Banach–Tarski paradox. Likewise, any physical measurement or dart throw lands within a **region of positive area** determined by finite precision, never on an infinitely specified point. Declaring "probability $0$ = impossible" and grounding probability solely on positive-measure figures cleanly dissolves geometric probability paradoxes.
+
+---
+
+### 1.3 Anticipated Objections and Rebuttals (Q&A)
+
+* **Objection 1 [Logic & Objects — Dedekind Cut Argument]:** *"If closed statements like $H(n)$ have objective truth values in the truth layer, then every rational comparison '$q < x$' for $x = 0.H(1)H(2)\cdots$ also has a determinate truth value. Doesn't that automatically define $x$ as a real number via a Dedekind cut?"*
+  * **Rebuttal:** This conflates the *existence of truth values of propositions* with the *operational existence of an arithmetic quantity*. Here, a number is not a non-constructive collection of truth values (a Dedekind cut), but an algorithmic limit process capable of producing rational approximations and error bounds in finite steps. Without computable approximations, neither order comparison nor arithmetic can be executed, so the object is not a number ($\perp$). Likewise, $\mathbb{R}$ exists not as a completed list, but as an open-ended domain (type) of processes satisfying this constructive criterion.
+
+* **Objection 2 [Numbers & Geometry 1 — Density Under Infinite Subdivision]:** *"If a primitive segment is represented by a dense rational interval, shouldn't every piece—no matter how finely subdivided—still contain numbers?"*
+  * **Rebuttal:** Any fixed single segment is represented by a dense interval, but in an **infinite subdivision limit** where piece widths shrink to $0$, integer counts and rational lengths decouple. At stage $n$, take a grid of resolution $u_n = \frac{1}{n}$ on $[0, 1]$ and place one primitive segment of length $\ell_n = \frac{1}{2n}$ centered strictly inside each of its $n$ cells. The number of $u_n$-grid ticks captured per piece is $0$ at every stage by integer truncation ($\lfloor \ell_n / u_n \rfloor = \lfloor \frac{1}{2} \rfloor = 0$), whereas the sum of lengths remains fixed at $n \cdot \frac{1}{2n} = \frac{1}{2}$. Point counts cannot reconstruct geometric measure in the limit.
+
+* **Objection 3 [Numbers & Geometry 2 — Singular Covers vs. Heine–Borel]:** *"Computable analysis constructs a sequence of intervals (a Kleene singular cover) covering every computable real in $[0, 1]$ with total length less than an arbitrary $\varepsilon > 0$. Doesn't this contradict a segment of length $1$?"*
+  * **Rebuttal:** A *point-set cover* does not imply a *primitive segment cover*. A singular cover captures individual numerical positions in the world of numbers, but fails to form a **point-free overlapping cover** of the primitive segment $I(0, 1)$, where pieces must link together with strictly positive overlap (the chain breaks across uncomputable gaps). Whenever $I(0, 1)$ is covered in the point-free sense, a finite overlapping chain exists whose total length strictly exceeds $1$.
+
+* **Objection 4 [Numbers & Geometry 3 — Misconception of a 'Third Substance']:** *"If expelling every effective number in turn still leaves a complementary segment process $\{B_n\}$ with length limit $1$, does that mean the segment harbors 'third points (matter)' that are neither rational nor effective irrational?"*
+  * **Rebuttal:** No. Every positional value specifiable by a convergent process is either rational or an effective irrational. Because point sets and primitive segments belong to disjoint categories, **cross-category subtraction ("subtracting points from a segment to leave mysterious residual points") is ill-typed and undefined.** $\{B_n\}$ is not a static set of ghost points, but a pure geometric segment process across which no point persists in the limit.
+
+* **Objection 5 [Infinity & Size — Finite Differences vs. 'Part < Whole']:** *"If you grant $|\mathbb{N}\setminus\{1\}| = |\mathbb{N}|$, aren't you readmitting Cantor's paradox that a proper subset equals the whole?"*
+  * **Rebuttal:** This identity is required by geometric **translation invariance**. Shifting $\mathbb{N}$ rigidly rightward by $1$ unit yields $\mathbb{N}+1 = \{2, 3, 4, \dots\} = \mathbb{N}\setminus\{1\}$; preserving $|\mathbb{N}+1| = |\mathbb{N}|$ requires grouping finite additions, removals, and bounded-oscillation shifts ($|\Delta(x)| \le C$ for some constant $C$) into the same size equivalence class. Without invoking non-constructive ultrafilters, every substantive reduction—whether a drop in asymptotic density (evens vs. naturals) or an infinite deficit that leaves the density ratio at $c = 1$, such as removing all squares ($\Delta \to -\infty$)—strictly satisfies $\text{Part} < \text{Whole}$.
+
+* **Objection 6 [Operations & Probability — Naming an Arbitrary Natural Number]:** *"Even if a dart cannot hit a single point, can't a human mind simply pick 'a random natural number' at will?"*
+  * **Rebuttal:** Any number a finite physical brain or machine can utter within finite time is a **finite discrete selection** bounded by some expressible upper limit ($\le N$). Uniform random sampling across the entirety of $\mathbb{N}$ assigning equal positive probability to every integer is impossible in principle, confirming rather than refuting the interval/finite probability law.
+
+---
+
+## Part II. Master Constitution of the Finite-Constructive Continuum and Multidimensional Infinity
+
+This Constitution codifies the philosophy of Part I into a rigorous axiomatic system.
+
+---
+
+### §0. Primitive Objects and the Two-Tier Logical Framework
+
+1. **Primitive Objects:** Positive natural numbers $\mathbb{N} = \{1, 2, 3, \dots\}$ (canonically translated with $\mathbb{N}_0$ including $0$ during formal coding), rational numbers $\mathbb{Q}$, point-free $d$-dimensional primitive geometric figures $I_d$ ($d=1$ segments, $d=2$ surfaces, $d=3$ solids, etc.), and finite arithmetic-logical rules.
+2. **Construction and Comparison of Effective Reals ($\mathbb{R}$):** An effective real is defined exclusively as a Cauchy process for which both of the following constitutive rules are finitely determined by oracle-free pure algorithms:
+   * (a) A sequence generator producing a rational approximation $q_n$ at each stage $n$.
+   * (b) A modulus of convergence generator producing $N(k)$ for each error bound $1/k$ ($k \in \mathbb{N}$) such that $m, n \ge N(k) \implies |q_m - q_n| < 1/k$.
+   * *Derived Comparison Rule:* Equality ($=_R$) and strict inequality ($<_R$) between effective reals are evaluated directly from (a) and (b) using their embedded moduli $N(k)$. Consequently, strict inequality $x <_R y$ is finitely verifiable ($\Sigma^0_1$).
+3. **Two-Tier Separation (Objective Truth Layer vs. Operational Construction Layer):** Every closed first-order arithmetic sentence free of $\perp$ possesses an objective truth value in $\{\mathrm{T}, \mathrm{F}\}$ and obeys the classical Law of Excluded Middle (LEM) and proof by contradiction, regardless of finite algorithmic termination. However, propositional truth does not entail operational objecthood; every number, function, and geometric process must pass pure algorithmic determinacy conditions.
+4. **Quarantine of Invalidity ($\perp$) and Guarded Negation:** Self-referential loops, ungrounded infinite regresses, and domain- or category-violating expressions are quarantined as invalid ($\perp$). Because $\perp$ is not a manipulable value, no rule may branch on whether an expression is $\perp$ to output a valid value (though outer propositional short-circuiting $\mathrm{False} \land \perp = \mathrm{False}$ and $\mathrm{True} \lor \perp = \mathrm{True}$ holds). Negation ($\lnot$) of formulas containing real or function terms is interpreted strictly as guarded internal negation presupposing term validity; proof by contradiction applies only to objects guaranteed not to be $\perp$.
+
+---
+
+### §1. Axiom 1: Determinacy of Definition and Rejection of Non-Constructive/Pathological Entities
+
+1. **The Halting Predicate and Exclusion of Non-Constructive Numbers:** The halting predicate $H(e, n)$ for pure algorithms is determinate as an arithmetic predicate in the truth layer, whereas a self-referential machine $d_H$ invoking $H$ internally is not a pure algorithm and is invalid ($\perp$). Quantities with uncomputable terms such as $0.H(1)H(2)\cdots$ and quantities with uncomputable convergence moduli such as Chaitin's $\Omega$ or limits of Specker sequences fail §0.2 and are invalid as numbers ($\perp$).
+2. **Bifurcated Verdict on Diagonalization and Rejection of Transfinite Cardinals:**
+   * Diagonalization over the total list of all program codes collapses into self-execution divergence ($\perp$) at its own code index.
+   * Diagonalization over any computable sublist $L$ of verified effective reals yields a new effective real outside $L$, signifying the **computational openness** (impossibility of single-algorithm enumeration) of effective reals without licensing transfinite cardinals ($\aleph_0, \aleph_1, 2^{\aleph_0}, \dots$) or uncountable sets.
+
+---
+
+### §2. Axiom 2: Category-Specific Size Comparison and Rules of Position, Density, and Measure
+
+Size comparison assigns a unique verdict in $\{<, =, >, \parallel\text{ (incomparable)}\}$ exclusively to pairs belonging to the same ontological category (within point sets, or within primitive figures $I_d$ of identical dimension $d$).
+
+1. **Categorical Separation and Dimensional Incommensurability:** Size comparison expressions between a point set and a primitive figure ($I_d$), or between primitive figures of distinct dimensions ($I_d$ and $I_e$ for $d \neq e$), are invalid due to category mismatch ($\perp$). Evaluating a higher-dimensional measure $\mu_d$ on a lower-dimensional figure ($d' < d$) is defined separately as a measure-function value $\mu_d = 0$, distinct from size comparison.
+2. **Type Hierarchy Within Point Sets ($\text{Finite} \ll \text{Discrete Infinite} \ll \text{Dense}$):**
+   * A subset $S \subseteq \mathbb{Q}$ is **discrete** if its intersection with every bounded interval is finite, and **dense** if it meets every open subinterval of some open interval.
+   * Finite sets are compared by element count and are strictly smaller than all infinite point sets; discrete infinite sets are always of strictly lower order than dense sets ($|\mathbb{N}| \ll |\mathbb{Q}|$). Inhomogeneous point sets that are neither discrete nor dense (e.g., $\{1/n : n \in \mathbb{N}\}$) and collections of irrational limits lie outside the scope of this baseline axiom.
+3. **Cumulative Deviation ($\Delta$) Rule for Discrete Infinite Subsets ($A, B \subseteq \mathbb{N}$):**
+   Size is determined exhaustively and mutually exclusively by the limit regime of the cumulative deviation $\Delta_{AB}(x) = |A \cap [1,x]| - |B \cap [1,x]|$:
+   * $|A| < |B| \iff \lim_{x \to \infty} \Delta_{AB}(x) = -\infty$ (negative definite divergence; this automatically subsumes any asymptotic density ratio $c = \lim_{x \to \infty} \frac{|A \cap [1,x]|}{|B \cap [1,x]|} \in [0, 1)$, denoted in shorthand as $|A| = c|B|$, e.g., $|\text{Evens}| = \frac{1}{2}|\mathbb{N}|$).
+   * $|A| = |B| \iff |\Delta_{AB}(x)| \le C$ for some constant $C \ge 0$ and all $x$ (**interval stability / bounded oscillation**; groups finite element additions/removals, translations, and bounded alternating oscillations into one size equivalence class, e.g., $|\text{Odds}| = |\text{Evens}|$, $|\mathbb{N}+1| = |\mathbb{N}|$).
+   * $|A| > |B| \iff \lim_{x \to \infty} \Delta_{AB}(x) = +\infty$ (positive definite divergence; this automatically subsumes any asymptotic density ratio $c > 1$).
+   * $A \parallel B \iff \Delta_{AB}(x)$ is **unbounded yet fails to diverge definitely to $+\infty$ or $-\infty$** (encompassing both two-sided unbounded oscillation, $\liminf = -\infty$ and $\limsup = +\infty$, and one-sided unbounded oscillation, where one of $\liminf$, $\limsup$ is finite and the other is infinite).
+   * *Remark (ratio $c = 1$):* A limit density ratio of $1$ does not by itself decide the verdict; it is settled by $\Delta_{AB}$ alone (bounded $\Rightarrow$ $=$; definite divergence $\Rightarrow$ $<$ or $>$; otherwise $\parallel$). For instance, $|\mathbb{N}\setminus\{n^2 : n \in \mathbb{N}\}| < |\mathbb{N}|$, because $\Delta \to -\infty$ even though $c = 1$.
+   * Disjoint union preservation: Whenever $A \cap D = B \cap D = \emptyset$, the identity $\Delta_{(A \cup D)(B \cup D)}(x) = \Delta_{AB}(x)$ preserves all four verdicts. (Uniformly discrete rational subsets with bounded local density per unit length extend identically via symmetric intervals $[-x, x]$.)
+4. **Farey Denominator Exhaustion Rule for Dense Point Sets:**
+   For a bounded interval $J$ of positive length and $N \in \mathbb{N}$, define the reduced fraction count up to denominator $N$:
+   $$F_N(J) = \#\left\{ \frac{p}{q} \in J \;:\; \gcd(p,q) = 1,\ 1 \le q \le N \right\}$$
+   Rational sets on bounded positive-length intervals $J_1, J_2$ are judged via the limit ratio $c = \lim_{N \to \infty} \frac{F_N(J_1)}{F_N(J_2)}$ as $<$ if $c < 1$, $=$ if $c = 1$, $>$ if $c > 1$, and $\parallel$ if the limit fails to exist (no $\Delta$-refinement is applied). By Farey equidistribution, this size is directly proportional to interval length and invariant under translation ($|\mathbb{Q} \cap [0,2]| = 2|\mathbb{Q} \cap [0,1]|$, $|\mathbb{Q} \cap [0,1]| = |\mathbb{Q} \cap [1,2]|$).
+5. **Comparison Within Same-Dimension Primitive Figures ($I_d$):** Primitive figures of the same dimension $d$ are compared exclusively by the effective real ratio and order of their intrinsic measure $\mu_d$ (length, area, volume).
+
+---
+
+### §3. Axiom 3: Non-Reductive Point-Free Geometry and Interval Representation
+
+1. **Representation Between Primitive Figures and Dense Point-Intervals:** Primitive figures ($I_1, I_2, I_3, \dots$) do not contain points as elements and carry only positive intrinsic measure ($\mu_d > 0$) without open/closed boundary distinctions. In the numerical realm, all gaplessly dense point-intervals sharing effective real endpoints $a <_R b$ (open $(a, b)$, closed $[a, b]$, half-open, etc.) **represent** the exact same $1\mathrm{D}$ primitive segment $I(a, b)$ of intrinsic length $\mu_1(I(a,b)) = b - a$.
+2. **Finite-Stage Limit Measure:** Infinite subdivision, removal, and integration processes do not reify completed point-dust sets; at each finite stage $n$, they are specified as finite unions $E_n$ of primitive figures. Whenever the measure sequence $\mu_d(E_n)$ satisfies §0.2, its limit real $\lim_{n \to \infty} \mu_d(E_n)$ defines the limit measure.
+3. **Point-Free Overlapping Covers and Length Lower-Bound Preservation:** A primitive segment $I(a, b)$ is **covered in the point-free sense** by a sequence $\{I(c_i, d_i)\}$ iff there exists a finite chain $I(c_{i_1}, d_{i_1}), \dots, I(c_{i_m}, d_{i_m})$ covering both endpoints with margin and overlapping strictly with positive length between adjacent pieces:
+   $$c_{i_1} <_R a, \qquad d_{i_m} >_R b, \qquad c_{i_{r+1}} <_R d_{i_r} \quad (1 \le r < m)$$
+   Every point-free cover satisfies the strict total length lower bound $\sum_{r=1}^m (d_{i_r} - c_{i_r}) >_R b - a$. Singular point covers capturing all effective real positions with total length $< \varepsilon$ cover only the numerical set and never constitute a point-free cover of the primitive segment.
+
+---
+
+### §4. Axiom 4: Rational-Based Functions and Closure of Effective Analytic and Smooth Classes
+
+1. **Continuous Functions as Limit Transformations:** Every function $f$ is primarily defined by a pure algorithm over a rational domain $D_{\mathbb{Q}}$, operating on the continuum as a limit transformation sending convergent rational Cauchy processes to convergent Cauchy processes.
+2. **Real Limit Evaluation:** For an effective real $\alpha$ (including domain boundary points via inward one-sided limits), $f(\alpha) = L$ is established iff for all effective rational Cauchy processes $\{q_n\} \subseteq D_{\mathbb{Q}}$ converging to $\alpha$, the values $\{f(q_n)\}$ converge uniformly (with an effective modulus) to the same effective real $L$; points of discontinuity or non-convergence evaluate to $\perp$.
+3. **Operational Closure of Effective Analytic and Effective Smooth ($C^\infty_{\mathrm{eff}}$) Function Classes:**
+   * **Effective Analytic Class:** Functions specified by pure algorithms for power-series coefficients $\{a_n\}$ together with positive rational bounds $M, R$ satisfying $\forall n,\, |a_n| \le_R M \cdot R^{-n}$ (encompassing all elementary functions) are uniformly closed under addition, multiplication, differentiation, integration, evaluation within the radius of convergence, and division/composition bounded away from zero.
+   * **Effective Smooth Class ($C^\infty_{\mathrm{eff}}$):** Functions specified by pure algorithms bundling derivative sequences of all orders alongside moduli of uniform continuity on bounded intervals (including cutoff bump functions such as $e^{-1/x^2}$) are likewise closed under arithmetic, composition, differentiation, integration, and irrational evaluation. Within both classes, classical calculus operates seamlessly without case-by-case modulus re-verification.
+
+---
+
+### §5. Axiom 5: Constructive Selection Principle and Interval Probability Law
+
+1. **Rule-Based Selection, Intermediate Value Theorem (IVT), and Extreme Value Theorem (EVT):** Every selection must be specified by a finite formula; the non-constructive Axiom of Choice is invalid ($\perp$).
+   * **Approximate Roots and Extrema (Uniform Operational Law):** By minimal rational index search and iterated bisection, uniform pure algorithms produce, for every effective continuous $f$ on $[a, b]$, rational $\varepsilon$-approximate maximizers/minimizers (EVT) and, whenever $f(a) <_R 0 <_R f(b)$, rational $\varepsilon$-approximate roots (IVT). Moreover, the **exact extreme values** $\max_{[a,b]} f,\, \min_{[a,b]} f \in \mathbb{R}$ are uniformly computable as effective reals.
+   * **Exact Roots vs. Exact Maximizers (Non-Uniform Existence):** For any effective continuous $f$ with $f(a) <_R 0 <_R f(b)$, an exact effective real root exists non-uniformly in the truth layer ($\mathrm{PA}$ proves $\exists x\,(\mathrm{Real}(x) \land f(x) =_R 0)$ via classical disjunction: either some rational bisection midpoint hits $0$ exactly, or every midpoint is strictly non-zero and its sign is decided in finite steps by §0.2), and it is extracted *uniformly* whenever $f$ is locally monotone or transverse. For EVT, an exact effective real maximizer point ($x^* \in \mathbb{R}$ with $f(x^*) =_R \max f$) exists non-uniformly whenever every maximizer is isolated (equivalently, the maximizer set is finite) or $f$ is non-constant effective analytic (isolating the Specker–Lacombe counterexample, in which every maximizer is non-computable).
+2. **Conditional Validity of General Function and Sequence Theorems:** Outside the closed classes of §4.3, general theorems hold in explicitly conditioned form:
+   * Bounded monotone effective sequences converge to an effective real iff their modulus of convergence $N(k)$ is purely algorithmic (Specker limits are $\perp$).
+   * The derivative of a general effective $C^1$ function is effective iff the derivative possesses an effective modulus of continuity (Myhill's derivative is $\perp$).
+   * Solutions to partial differential equations such as the wave equation are guaranteed effective under sufficiently smooth ($C^\infty_{\mathrm{eff}}$) initial data (isolating the non-smooth Pour-El–Richards counterexample).
+3. **Interval Probability Law:** Random extraction of a single element or single real point of probability $0$ is impossible (probability $0$ = impossible). All valid probabilistic events are defined exclusively over finite discrete choices or primitive figures of positive measure ($\mu_d > 0$). Classical "probability $1$ (almost sure)" limit theorems translate into quantitative finite-sample bounds ($\forall \varepsilon, \delta > 0,\, \exists N_0 \dots$).
+
+---
+
+## Part III. Landscape Across All Branches of Mathematics and Systemic Impact
+
+This part maps how contemporary mathematics operates and reorganizes branch by branch under the Master Constitution of Part II.
+
+---
+
+### 3.1 Detailed Branch-by-Branch Impact Map
+
+#### 1. Number Theory, Arithmetic, Discrete Mathematics, and Cryptography — [Fully Preserved]
+* **Number Theory & Arithmetic:** Prime Number Theorem, Fermat's Last Theorem, Goldbach's Conjecture, Riemann Hypothesis, and all closed arithmetic or analytic number theory propositions retain objective truth values and classical proof by contradiction in the truth layer. *(Arithmetic statements independent of first-order $\mathrm{PA}$, such as Goodstein's Theorem, remain objectively determinate in the truth layer while lying beyond the formal derivability of system $T$.)*
+* **Discrete Math, Algorithms & Complexity:** Finite graph theory, finite combinatorics, public-key cryptography, and computational complexity ($\mathrm{P}$ vs. $\mathrm{NP}$, etc.) operate over finite rules and remain $100\%$ unchanged.
+
+#### 2. Algebra and Linear Algebra — [Finite/Constructive Domains Preserved / Transfinite Bases Abolished]
+* **Preserved:** Polynomial equations, Galois theory, finite-dimensional matrix decompositions and eigenvalues, finite groups/rings/fields, complex arithmetic ($a+bi$), and the Fundamental Theorem of Algebra hold intact.
+* **Abolished:** Non-constructive uncountable Hamel bases of infinite-dimensional vector spaces (e.g., decomposing $\mathbb{R}$ over $\mathbb{Q}$) and ultrafilter-dependent maximal ideal existence theorems are abolished ($\perp$).
+
+#### 3. Analysis and Differential Equations — [Applied Function Classes Preserved / Pathological Regimes Conditioned]
+* **Preserved (All Applied Calculus):** Within the effective analytic and effective smooth ($C^\infty_{\mathrm{eff}}$) classes—covering elementary and special physical functions (error functions, Bessel functions, etc.)—differentiation, integration, Taylor series, irrational substitution, and smooth ODE/PDE theory function identically to classical analysis, alongside the IVT and the exact extreme values and $\varepsilon$-optimizers of the EVT.
+* **Reorganized as Conditional Theorems (General Real Analysis):**
+  * Monotone Convergence Theorem $\longrightarrow$ converges iff modulus $N(k)$ is effective (isolating Specker sequences).
+  * $C^1$ Derivative Computability $\longrightarrow$ holds iff derivative continuity modulus is effective (isolating Myhill's example).
+  * PDE Solution Effectiveness $\longrightarrow$ guaranteed for smooth initial data (isolating Pour-El–Richards rough-data wave anomalies).
+  * Exact Maximizer Points in the EVT $\longrightarrow$ exist (non-uniformly) when the maximizer set is finite or $f$ is effective analytic (isolating the Specker–Lacombe counterexample).
+
+#### 4. Geometry, Topology, and Measure Theory — [Smooth Geometry Preserved / Point-Free Measure Established / Point-Dust Abolished]
+* **Preserved:** Euclidean geometry, conic sections, trigonometry, and smooth manifolds equipped with Riemannian curvature tensors built via $C^\infty_{\mathrm{eff}}$ bump functions (partitions of unity).
+* **Reorganized:** Point-set topology and geometric figures decouple. Heine–Borel compactness holds on **point-free overlapping covers** of primitive segments rather than point sets, and integration unifies around finite-stage limit measures of primitive figures free of point-dust sets.
+* **Abolished:** Vitali non-measurable sets, Banach–Tarski paradoxical decompositions, dimensional-collapse interpretations of space-filling Peano curves, and pathological Choice-dependent spaces in point-set topology (e.g., Stone–Čech compactification).
+
+#### 5. Probability Theory and Statistics — [Interval & Quantitative Probability / Single-Point Sampling Abolished]
+* **Reorganized:** Continuous probability distributions are defined strictly as integrals over positive-measure primitive regions (Bertrand-style ambiguities are resolved by specifying geometric invariance rules on positive regions). Asymptotic "almost sure" theorems (Strong Law of Large Numbers, Central Limit Theorem) translate into explicit finite-sample ($N$) error inequalities directly aligned with statistical practice.
+* **Abolished:** Dartboard paradoxes presupposing probability-$0$ single-point sampling and Martin-Löf random individual reals.
+
+#### 6. Theory of Infinity and Set Theory — [Transfinite Cardinals Abolished / Category-Specific Density & Measure Size Theory]
+* **Abolished:** Cantor's countable/uncountable dichotomy, transfinite cardinals and ordinals ($\aleph_0, \aleph_1, 2^{\aleph_0}, \dots$), the Continuum Hypothesis (CH), unrestricted infinite power sets, and ultrafilter-based nonstandard infinitesimals.
+* **Established:** Fine-grained intra-category size comparison: $|\text{Evens}| = \frac{1}{2}|\mathbb{N}|$, $|\text{Odds}| = |\text{Evens}|$, $|\mathbb{N}| \ll |\mathbb{Q}|$, and $|\mathbb{Q}\cap[0,2]| = 2|\mathbb{Q}\cap[0,1]|$ among point sets; intrinsic measure ratios ($|I(0,1)| : |I(0,2)| = 1 : 2$) among same-dimension figures; syntactic prohibition ($\perp$) of cross-category/cross-dimensional comparisons.
+
+#### 7. Mathematical Physics and Natural Sciences — [Fully Preserved & Conceptually Harmonized]
+* Smooth spacetime manifolds of General Relativity and separable Hilbert spaces with $\mathbb{N}$-indexed orthonormal bases in Quantum Mechanics are preserved intact.
+* Dirac delta distributions ($\delta(x)$), Feynman path integrals, and ultraviolet cutoff renormalization in Quantum Field Theory are rigorously justified in their authentic physical meaning—as **limits of finite-width wave packets and finite-discretization processes**—without artificial point-infinity reification.
+
+---
+
+### 3.2 Executive Summary of Systemic Scope
+
+| Category | Summary of Affected Mathematical Domains |
+| :--- | :--- |
+| **Preserved Intact** | Arithmetic & number-theoretic truth values, finite algebra, linear algebra, discrete math & cryptography, full calculus on effective analytic & $C^\infty_{\mathrm{eff}}$ classes, IVT, EVT (exact extreme values & $\varepsilon$-optimizers), smooth differential geometry, standard mathematical physics |
+| **Refined / Reorganized** | Conditioned theorems in general real analysis & PDEs (including exact maximizer points in the EVT), point-free Heine–Borel & limit-measure integration, positive-region & finite-sample quantitative probability, intra-category density/$\Delta$/measure size theory |
+| **Abolished Completely** | Transfinite cardinals, uncountable sets & Continuum Hypothesis, Vitali sets, Banach–Tarski paradox, Hamel bases & ultrafilters, uncomputable reals ($\Omega, 0.H\cdots$), probability-$0$ single-point extraction |
+
+---
+
+## Part IV (Appendix). Formal System $T$, Relative Consistency, and Faithfulness Verification Sketch
+
+### 4.0 Objective of Verification: Relative Consistency and Translational Faithfulness
+
+When foundational principles are revised as mapped in Part III, formal verification must address two distinct questions:
+
+1. **Relative Consistency and Arithmetic Conservativity:** Can the simultaneous adoption of two-tier logic, $\perp$-quarantine, $\Delta$- and Farey-based infinite size comparisons, and point-free geometry derive an internal contradiction ($0 = 1$) or alter standard arithmetic theorems?
+2. **Translational Faithfulness and Domain Coherence:** Because any syntactic definitional extension over $\mathrm{PA}$ is automatically conservative, the substantive mathematical task is verifying **faithfulness (adequacy)**—namely, that the formal definitions **D1–D9** (including guarded negation for $\perp$) accurately realize the axioms of Part II without hidden order reversals, halting-oracle leaks, or geometric measure collapses.
+
+This appendix encodes the Master Constitution of Part II as a formal system $T$ over first-order Peano Arithmetic ($\mathrm{PA}$), showing that **(1) Theorem A reduces the consistency of $T$ entirely to the consistency of $\mathrm{PA}$ while guaranteeing full arithmetic conservativity**, and **(2) the closure constructions of D4 together with Lemmas L0–L4 verify inside $\mathrm{PA}$ that the encoded axioms behave faithfully without arithmetic or geometric anomalies.** *(Mechanized verification of this encoding in Lean 4 without `Classical.choice` is designated as subsequent work.)*
+
+---
+
+### 4.1 Explicit Definitions of Formal System $T$ (D1–D9)
+
+System $T$ extends classical first-order Peano Arithmetic $\mathrm{PA}$ over the language $\mathcal{L}_{\mathrm{PA}}(0, S, +, \cdot, <)$ by adjoining explicit definitions (and formula schemas) **D1–D9**. Positive naturals $\mathbb{N}$ translate as $n \ge 1$, rationals $\mathbb{Q}$ are canonically coded via sign and coprime natural pairs, and all effective reals, functions, and primitive figures are represented by natural-number codes.
+
+* **D1 (Pure Algorithms and Totality):** $\{e\}(n)$ denotes the oracle-free partial computable function defined via Kleene's $T$-predicate $T(e, n, s)$ and output extractor $U(s)$:
+  $$\mathrm{Tot}(e) :\equiv \forall n\,\exists s\; T(e, n, s)$$
+
+* **D2 (Effective Reals):** For a paired code $x = \langle e, m \rangle$, $x$ is an effective real iff both the sequence generator $e$ and modulus generator $m$ are total and satisfy the Cauchy bound:
+  $$\mathrm{Real}(x) :\equiv \mathrm{Tot}(e) \land \mathrm{Tot}(m) \land \forall k \ge 1\ \forall i, j \ge \{m\}(k)\ \Bigl( |\{e\}(i) - \{e\}(j)| < \frac{1}{k} \Bigr)$$
+
+* **D3 (Real Equality and Strict Order — Direct Modulus Form):** For two effective reals $x = \langle e_x, m_x \rangle$ and $y = \langle e_y, m_y \rangle$, setting the joint evaluation stage $N_k := \max(\{m_x\}(4k), \{m_y\}(4k))$ defines equality ($\Pi^0_1$) and strict inequality ($\Sigma^0_1$) directly via finite-stage evaluation (provably equivalent in $\mathrm{PA}$ to quantifier-heavy limit definitions by the triangle inequality):
+  $$x =_R y :\equiv \forall k \ge 1\ \Bigl( |\{e_x\}(N_k) - \{e_y\}(N_k)| \le \frac{1}{2k} \Bigr)$$
+  $$x <_R y :\equiv \exists k \ge 1\ \Bigl( \{e_y\}(N_k) - \{e_x\}(N_k) > \frac{1}{k} \Bigr)$$
+
+* **D4 (Effective Functions and Closed Function Classes):**
+  * An effective continuous function $\mathrm{Fun}(e)$ maps $\mathrm{Real}$ codes to $\mathrm{Real}$ codes, respects $=_R$, and carries a computable modulus of continuity.
+  * An **effective analytic function** is coded as a triple $\langle e_c, M, R \rangle$ ($e_c$ generates coefficients $\{a_n\}$, $M, R \in \mathbb{Q}_{>0}$, and $\forall n,\, |a_n| \le_R M \cdot R^{-n}$). On any closed sub-radius $|x| \le_R r < R$, the tail error bound $\frac{M(r/R)^N}{1 - r/R}$ is primitive recursively computable, uniformly yielding valid codes under arithmetic, differentiation, integration, evaluation, and bounded division/composition.
+  * An **effective $C^\infty_{\mathrm{eff}}$ function** bundles codes for derivatives of all orders $k \ge 0$ together with continuity moduli on bounded intervals, enjoying identical closure properties.
+
+* **D5 ($d$-Dimensional Primitive Figures and Intrinsic Measure):** A $1\mathrm{D}$ primitive segment $I(a, b)$ is a pair of endpoint codes with $a <_R b$ and intrinsic length $\mu_1(I(a,b)) = b - a >_R 0$. For $d \ge 1$, an $I_d$ figure is coded as an interior-disjoint finite union of positive-edge coordinate orthotopes (modulo subdivision congruence) with intrinsic measure $\mu_d$ given by the finite sum of volumes. For lower-dimensional figures $E \in I_{d'}$ ($d' < d$), $\mu_d(E) := 0$ is defined as a measure-value abbreviation; an effective limit measure is the limit real of $\mu_d(E_n)$ whenever $\{\mu_d(E_n)\}$ satisfies D2.
+
+* **D6 (Point-Free Overlapping Cover):** A primitive segment $I(a, b)$ is covered by $\{I(c_i, d_i)\}$ $:\equiv$ there exist finitely many pieces $I(c_{i_1}, d_{i_1}), \dots, I(c_{i_m}, d_{i_m})$ satisfying strict overlap:
+  $$c_{i_1} <_R a, \qquad d_{i_m} >_R b, \qquad c_{i_{r+1}} <_R d_{i_r} \quad (1 \le r < m)$$
+
+* **D7 (Interval Representation Predicate $\mathrm{Rep}$):** No point-membership predicate ($\in$) is defined on primitive figures. Instead, an $\mathcal{L}_{\mathrm{PA}}$-definable subset $S \subseteq \mathbb{Q}$ with effective bounds $\inf(S) =_R a$, $\sup(S) =_R b$ ($a <_R b$) that meets every rational subinterval inside $(a, b)$ satisfies $\mathrm{Rep}(S, I(a, b))$. Both open and closed rational intervals represent the identical segment $I(a, b)$.
+
+* **D8 (Category-Specific Size Comparison Schema):** Defined exclusively within disjoint syntactic sorts; cross-sort comparisons are ill-formed ($\perp$).
+  1. **Point-Set Schema ($\text{Finite} \ll \text{Discrete Infinite} \ll \text{Dense}$):** Discrete infinite subsets $A, B \subseteq \mathbb{N}$ are compared exhaustively via $\Delta_{AB}(x) = |A \cap [1,x]| - |B \cap [1,x]|$: $<$ iff $\lim_{x \to \infty} \Delta_{AB}(x) = -\infty$; $=$ iff $\exists C \ge 0\ \forall x,\, |\Delta_{AB}(x)| \le C$ (interval stability); $>$ iff $\lim_{x \to \infty} \Delta_{AB}(x) = +\infty$; and $\parallel$ iff $\Delta_{AB}(x)$ is unbounded without tending definitely to $+\infty$ or $-\infty$ (two-sided or one-sided unbounded oscillation). Dense rational sets on positive bounded intervals $J_1, J_2$ are compared via the limit ratio $c = \lim_{N \to \infty} \frac{F_N(J_1)}{F_N(J_2)}$ of Farey counts $F_N(J) = \#\{\frac{p}{q} \in J : \gcd(p,q)=1, 1 \le q \le N\}$.
+  2. **Primitive Figure Sort ($I_d$):** Figures sharing identical dimension $d$ are compared strictly by real order ($<_R, =_R$) of their intrinsic measure $\mu_d$.
+
+* **D9 (Inductive Definedness $\mathrm{Def}$ and Guarded Translation $\iota$ of $\perp$):** In the spirit of the Logic of Partial Terms (Beeson), $\perp$ is not a domain element but the syntactic status of a term failing inductive definedness $\mathrm{Def}(t)$ ($t\!\downarrow$), and every atomic formula is strict in its terms:
+  1. *(Base terms)* For natural/rational terms $q$, $\mathrm{Def}(q) :\equiv \mathrm{True}$; for real variables/codes $x$, $\mathrm{Def}(x) :\equiv \mathrm{Real}(x)$; for primitive segment terms, $\mathrm{Def}(I(t_1, t_2)) :\equiv \mathrm{Def}(t_1) \land \mathrm{Def}(t_2) \land (t_1 <_R t_2)$.
+  2. *(Function application)* $\mathrm{Def}(\mathrm{app}(f, t)) :\equiv \mathrm{Fun}(f) \land \mathrm{Def}(t) \land \exists y\,\bigl(\mathrm{Graph}_f(t, y) \land \mathrm{Real}(y)\bigr)$, where $\mathrm{Graph}_f(t, y)$ is the $\mathcal{L}_{\mathrm{PA}}$ relation "$y$ is the code produced by $f$ from $t$" (so arguments outside the domain of $f$ are $\perp$). Compound expressions are unfolded from the inside out via these existential graph witnesses.
+  3. *(Atoms and guarded negation)* Every atomic predicate translates as $\iota(P(t_1, \dots, t_k)) :\equiv \bigwedge_{i=1}^k \mathrm{Def}(t_i) \land P^*(t_1, \dots, t_k)$, and guarded internal negation as $\iota(\lnot_g P(t_1, \dots, t_k)) :\equiv \bigwedge_{i=1}^k \mathrm{Def}(t_i) \land \lnot P^*(t_1, \dots, t_k)$, where $P^*$ is the $\mathcal{L}_{\mathrm{PA}}$-level predicate on codes, applied to the graph witness $y$ of every compound term (the choice of witness is immaterial because $f$ respects $=_R$ by D4). Hence an invalid term satisfies neither $P$ nor $\lnot_g P$, which blocks unguarded reductio ad absurdum over $\perp$. The outer propositional identities $\mathrm{False} \land \psi \equiv \mathrm{False}$ and $\mathrm{True} \lor \psi \equiv \mathrm{True}$ hold trivially for the translated formulas, and closed pure $\mathcal{L}_{\mathrm{PA}}$ sentences retain the full classical Law of Excluded Middle ($\sigma \lor \lnot\sigma$).
+
+---
+
+### 4.2 Relative Consistency Theorem and Faithfulness Lemmas (L0–L4)
+
+#### Theorem A [Relative Consistency and Arithmetic Conservativity]
+Via the guarded unfolding translation $\iota$ mapping every well-formed formula $\psi$ of $T$ into a pure $\mathcal{L}_{\mathrm{PA}}$ formula (with $\iota(\sigma) \equiv \sigma$ for every pure arithmetic sentence $\sigma$), we have:
+$$\mathrm{PA} \vdash \iota(\psi) \iff T \vdash \psi$$
+Consequently, Primitive Recursive Arithmetic ($\mathrm{PRA}$) proves both:
+1. **Relative Consistency:** $\mathrm{Con}(T) \iff \mathrm{Con}(\mathrm{PA})$.
+2. **Arithmetic Conservativity:** For every pure $\mathcal{L}_{\mathrm{PA}}$ sentence $\sigma$, $T \vdash \sigma \iff \mathrm{PA} \vdash \sigma$.
+
+* **Proof Note:** Because $T$ adjoins only explicit definitions and $\mathcal{L}_{\mathrm{PA}}$-definable schemas D1–D9 to $\mathrm{PA}$, conservativity and relative consistency follow immediately from the standard Definitional Extension Theorem of first-order logic (Shoenfield). The non-trivial mathematical verification lies in proving that $\iota$ **faithfully captures** the intended axioms of Part II inside $\mathrm{PA}$—established by Lemmas L0–L4 below. $\blacksquare$
+
+---
+
+#### Faithfulness and Anomaly-Check Lemmas (Provable Inside $\mathrm{PA}$)
+
+* **Lemma L0 [Exhaustiveness and Order Soundness of the $\Delta$-Rule]:** For infinite $A, B, C \subseteq \mathbb{N}$, the four regimes of D8.1 are mutually exclusive and exhaustive in classical $\mathrm{PA}$, and asymptotic density ratio $c \in [0, 1)$ entails $\lim_{x \to \infty} \Delta_{AB}(x) = -\infty$. By the telescoping identity $\Delta_{AC}(x) = \Delta_{AB}(x) + \Delta_{BC}(x)$, $<$ is a **strict partial order**, $=$ is an **equivalence relation** compatible with $<$ (if $|A| = |A'|$ and $|A'| < |B|$, then $\Delta_{AB} = \Delta_{AA'} + \Delta_{A'B} \to -\infty$), and disjoint unions ($A \cap D = B \cap D = \emptyset$) satisfy $\Delta_{(A \cup D)(B \cup D)}(x) = \Delta_{AB}(x)$.
+
+* **Lemma L1 [Computational Non-Interference of $\perp$-Quarantine]:** $\mathrm{PA}$ proves:
+  $$\mathrm{PA} \vdash \lnot\exists e\,\Bigl( \mathrm{Tot}(e) \land \forall d\,\bigl( \{e\}(d) = 0 \leftrightarrow \mathrm{Tot}(d) \bigr) \Bigr)$$
+  Thus admitting classical LEM for the halting predicate in the truth layer combined with D9's guarded translation never allows any pure algorithm to decide validity ($\neq \perp$) or leak oracle information into operational functions.
+
+* **Lemma L2 [Coherence Between Farey Rational Size and Geometric Length]:** By periodicity of $\gcd(p, q) = 1$ for $q \ge 2$, Euler totient summation $\Phi(N) = \sum_{q=1}^N \varphi(q) \ge \frac{1}{4}N^2$, and Möbius inversion, elementary arithmetic inside $\mathrm{PA}$ proves for any rational-endpoint interval $J = [a, b]$ ($b > a$):
+  $$F_N([a, b]) = (b - a)\,\Phi(N) + O(N \ln N)$$
+  Hence $\lim_{N \to \infty} \frac{F_N(J_1)}{F_N(J_2)} = \frac{b_1 - a_1}{b_2 - a_2}$, matching geometric length ratios and translation invariance.
+
+* **Lemma L3 [Length Preservation of Point-Free Covers vs. Singular Point Covers]:**
+  * (a) Under the finite overlapping chain condition of D6, finite induction on piece count $m$ inside $\mathrm{PA}$ proves the strict length lower bound $\sum_{r=1}^m (d_{i_r} - c_{i_r}) >_R b - a$, ruling out measure collapse.
+  * (b) Conversely, Kleene singular covers assigning width $\varepsilon \cdot 2^{-e}$ to halting indices cover every $\mathrm{Real}(x)$ with finite partial sums strictly below $\varepsilon$; by the contrapositive of L3(a), $\mathrm{PA}$ proves they cannot form a D6 overlapping chain.
+
+* **Lemma L4 [Arithmetic Soundness of Decoupling Point Count from Length]:**
+  * (a) *(Operational Layer)* Placing one primitive segment of length $\ell_n = \frac{1}{2n}$ centered strictly inside each of the $n$ cells of the grid of resolution $u_n = \frac{1}{n}$ on $[0, 1]$ yields an effective sequence $E_n$ capturing $0$ grid points at every stage ($\lfloor \ell_n / u_n \rfloor = 0$; concretely, for $0 \le i < n$ no grid tick $\frac{m}{n}$ lies in $[\frac{4i+1}{4n}, \frac{4i+3}{4n}]$) while maintaining constant total measure $\mu_1(E_n) = n \cdot \frac{1}{2n} = \frac{1}{2}$.
+  * (b) *(Truth Layer)* For the $\mathcal{L}_{\mathrm{PA}}$-definable enumeration $\{x_k\}$ of all $\mathrm{Real}(x)$ codes in $[0, 1]$ (indeed for any enumerated sequence), enclosing $x_1, \dots, x_n$ in radii $\varepsilon_n = \frac{1}{2n^2}$ yields arithmetic figure sequences $A_n$ and complementary finite unions $B_n$ such that every $x_k$ is excluded from $B_n$ for all $n \ge k$, while $\mathrm{PA}$ proves $\mu_1(A_n) \le \frac{1}{n} \to 0$ and $\mu_1(B_n) \ge 1 - \frac{1}{n} \to 1$.
+
+---
+
+### 4.3 Summary of Formal Guarantees and Remaining Work
+
+1. **Relative Consistency [Guaranteed by Theorem A]:** Because $T$ is a definitional extension of $\mathrm{PA}$, its internal consistency reduces strictly to $\mathrm{Con}(\mathrm{PA})$.
+2. **Arithmetic Conservativity vs. Constructive Adequacy for Applied Analysis:**
+   * *Arithmetic & Computational Conservativity (Formal Guarantee):* By Theorem A, $T$ proves the exact same pure arithmetic and finite computational sentences as $\mathrm{PA}$, introducing zero discrepancies into number theory or discrete computation.
+   * *Adequacy for Applied Calculus (Closure Result):* By the explicit modulus bounds of D4, standard differential and integral calculus operations restricted to the effective analytic and effective smooth ($C^\infty_{\mathrm{eff}}$) function classes are constructively closed inside $T$ and agree numerically with classical evaluations.
+3. **Remaining Research Tasks:**
+   * Mechanizing Theorem A, the guarded translation $\iota$ of D9, and Lemmas L0–L4 in the **Lean 4** proof assistant without `Classical.choice`.
+   * Extending point-set size comparison rules beyond discrete and dense regimes to inhomogeneous sets of varying local density such as $\{1/n : n \in \mathbb{N}\}$.
