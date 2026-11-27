@@ -351,3 +351,183 @@ brace $ of all $\mathrm{Real}(x)$ codes in $[0, 1]$ (indeed for any enumerated s
    * Mechanizing Theorem A, the guarded translation $\iota$ of D9, and Lemmas L0–L4 in the **Lean 4** proof assistant without `Classical.choice`.
    * Extending point-set size comparison rules beyond discrete and dense regimes to inhomogeneous sets of varying local density such as $\lbrace 1/n : n \in \mathbb{N}
 brace $.
+
+# Part V. Universal Domain Completion: Extension Constitution (§6–§10), Formal Definitions (D10–D14), and Precision Refinements
+
+> **Note.** Part V is the extension module that follows Parts I–IV (System $T$ as a definitional extension of $\mathrm{PA}$). Cross-references such as §0.3, §1.1, Rationale 1.3, D9, and L5 point to those parts.
+
+---
+
+## 5.0 Purpose of This Expansion Module
+
+Parts I–IV establish the foundational architecture of System $T$ as a pure definitional extension of standard first-order Peano Arithmetic ($\mathrm{PA}$), encompassing number theory, discrete mathematics, classical smooth analysis ($C^\infty_{\mathrm{eff}}$), point-free primitive measure ($\mu_d$), and shock/quantum integral spaces ($L^1_{\mathrm{eff}}, L^2_{\mathrm{eff}}$).
+
+Part V completes the coverage of modern mathematics across five remaining structural domains—**category theory and algebraic geometry, Sobolev partial differential equations and functional analysis, fractal multi-scale geometry, continuous-time stochastic calculus, and higher finite combinatorics beyond $\mathrm{PA}$'s $\varepsilon_0$ ceiling**—without conceding a single inch to transfinite cardinals, non-constructive choice, or point-set reductionism. Finally, Section 5.4 records four precision technical refinements (R1–R4) that seal subtle edge cases in Parts I–IV.
+
+---
+
+## 5.1 Extension of the Master Constitution (§6–§10)
+
+### §6. Axiom 6: Open-Ended Category Schemas and Point-Free Algebraic Geometry
+
+1. **Categories Without Transfinite Universes:** Because infinity in this framework is an open-ended generative rule rather than a completed totality, "large" mathematical structures (the schema of groups, rings, smooth manifolds, or $L^p_{\mathrm{eff}}$ spaces) are formulated directly as **open-ended rule-schemas** of valid object codes and structure-preserving morphism algorithms. No Grothendieck universes or inaccessible cardinals are required; Russell- or Girard-type paradoxes ("the category of all categories acting dynamically upon itself") are automatically isolated as ungrounded static–dynamic equivocations ($\perp$) under §1.1.
+
+2. **Point-Free Zariski Lattices Instead of Prime-Ideal Point Sets:** Classical algebraic geometry reifies the spectrum $\mathrm{Spec}(R)$ of a commutative ring $R$ as a completed set of prime ideals via Zorn's Lemma (non-constructive choice $\perp$). In System $T$, affine algebraic geometry is grounded directly in the **constructive Zariski lattice** $\mathcal{L}(R)$ of formal basic-open regions $D(a)$ ($a \in R$), where covering relations reduce entirely to finite radical-membership identities:
+
+   $$
+   D(c) \le \bigvee_{i=1}^m D(a_i) \iff \exists k \in \mathbb{N},\ c^k \in \langle a_1, \dots, a_m \rangle_R
+   $$
+
+3. **Finite Cellular Homology and Čech Cohomology:** Topological invariants of smooth manifolds and algebraic varieties are computed constructively over finite simplicial complexes and finite §3.3 point-free overlapping covers (Čech nerves), preserving modern cohomological reductions to $\mathcal{L}_{\mathrm{PA}}$ number theory without point-set pathologies.
+
+### §7. Axiom 7: Point-Free Sobolev Processes ($W^{k,p}_{\mathrm{eff}}$) and Constructive Functional Analysis
+
+1. **Higher Weak-Derivative Processes ($W^{k,p}_{\mathrm{eff}}$ and $H^s_{\mathrm{eff}}$):** Extending §4.3, non-smooth solutions of modern nonlinear and elliptic/hyperbolic PDEs (Navier–Stokes, Einstein, and Yang–Mills equations) are defined without measure-zero point-dust equivalence classes as modulated sequences $\lbrace f_n \rbrace \subset C^\infty_{\mathrm{eff}}(\Omega)$ that are simultaneously Cauchy under finite Riemann integration across all multi-index partial derivatives $|\alpha| \le k$.
+
+2. **Constructive Duals and Variational Solvability:** Ultrafilter-dependent Hahn–Banach extensions and Banach–Alaoglu weak-$\ast$ compactness are rejected ($\perp$). In their place, norm-attaining constructive dual functionals on separable uniformly convex spaces ($L^p_{\mathrm{eff}}, W^{k,p}_{\mathrm{eff}}$ for $1 < p < \infty$), Lax–Milgram variational coercivity, and Rellich–Kondrachov finite-dimensional approximation bounds hold with explicit convergence moduli.
+
+### §8. Axiom 8: Multi-Scale Fractal Processes and Non-Integer Scaling Dimension
+
+1. **Fractals as Finite-Stage Geometric Processes:** Self-similar curves, turbulent dissipation zones, and chaotic attractors are never reified as completed point-dust sets with uncountable Hausdorff covers ($\perp$). A fractal object in ambient dimension $d$ is an open-ended sequence of finite unions of primitive $d$-dimensional figures $\mathcal{F} = \lbrace E_n \rbrace_{n \ge 1}$ generated at explicit spatial resolution scales $\varepsilon_n \to 0^+$.
+
+2. **Purpose-First Scaling Dimension and Renormalized Content:** Under §2.2 (Three-Stage Comparison Protocol), evaluating ambient $d$-dimensional measure yields $\lim_{n\to\infty}\mu_d(E_n) =_R 0$ for thin fractals, whereas declaring **multi-scale box-occupancy** as the target purpose yields the effective Minkowski–Bouligand scaling exponent
+
+   $$
+   s(\mathcal{F}) := \lim_{n \to \infty} \frac{\ln N_{\varepsilon_n}(E_n)}{\ln(1/\varepsilon_n)} \in \mathbb{R}_{\mathrm{eff}}
+   $$
+
+   and the renormalized $s$-dimensional scaling content $\mu_s(\mathcal{F}) := \lim_{n \to \infty} \varepsilon_n^{s} N_{\varepsilon_n}(E_n) \in \mathbb{R}_{\mathrm{eff}}$ whenever the modulated limits exist. Cross-exponent content comparisons ($s_1 \neq s_2$) are ill-formed ($\perp$).
+
+### §9. Axiom 9: Discrete-to-Continuum Stochastic Processes and Point-Free Itô Calculus
+
+1. **Exact Categorical Symmetry Between Geometry and Probability:** Applying either geometric measure $\mu_d$ or continuum probability $\mathbb{P}$ directly to bare singletons or point-sets is a category violation ($\perp$). Valid figures and valid continuum events are exclusively positive-measure primitive regions $I_d$ ($\mu_d >_R 0$), while shrinking primitive regions $I_d(x; \varepsilon_n)$ as $\varepsilon_n \to 0^+$ yield $\lim_{n\to\infty} \mu_d =_R 0$ and $\lim_{n\to\infty} \mathbb{P} =_R 0$ under identical arithmetic bounds.
+
+2. **Continuous-Time Processes Without Uncountable Path Spaces:** Classical Wiener measure over an uncountable set of nowhere-differentiable point-functions is rejected ($\perp$). Continuous-time diffusion and stochastic differential equations ($dX_t = b(X_t)dt + \sigma(X_t)dW_t$) are defined constructively as modulated limit processes of finite time-grid ($\Delta t_n = T \cdot 2^{-n}$) discrete random walks and piecewise-smooth Wong–Zakai / rough-path trajectories evaluated solely on:
+   - (a) **Finite Cylinder-Interval Events:** $\mathcal{C} = \prod_{j=1}^m I(a_j, b_j)$ at rational observation times $0 < t_1 < \dots < t_m \le T$; and
+   - (b) **Smooth Observable Expectations & Density PDEs:** $\lim_{n\to\infty} \mathbb{E}_n[\Phi(X^{(n)}_{t_1}, \dots, X^{(n)}_{t_m})] \in \mathbb{R}_{\mathrm{eff}}$ for $\Phi \in C^\infty_{\mathrm{eff}}$, coupled with probability-density evolution in $L^1_{\mathrm{eff}} \cap W^{k,2}_{\mathrm{eff}}$ via Fokker–Planck equations.
+
+### §10. Axiom 10: Grounded Proof-Strength Hierarchies ($T_1 \subsetneq T_2 \subsetneq \cdots$) Beyond $\varepsilon_0$
+
+1. **Distinguishing Finite-Combinatorial Strength from Set-Theoretic Infinity:** Purely finitary combinatorial theorems expressible in $\mathcal{L}_{\mathrm{PA}}$—such as Goodstein's theorem, Paris–Harrington Ramsey bounds, and Kruskal's tree theorem (underlying Robertson–Seymour graph minor theory)—possess determinate truth values in the §0.3 Grounded Arithmetic Truth Layer, yet exceed the $\varepsilon_0$ induction ceiling of base $\mathrm{PA}$ ($T_1$).
+
+2. **Open-Ended Extension via Grounded Recursive Ordinal Notations:** Rather than postulating completed infinite sets ($\mathrm{ZFC}$) to prove higher finite combinatorics, System $T$ operationalizes Rationale 1.3(③) ($[1, 2, 3] \to 4$): whenever a domain requires stronger induction, the finite axiom list $T_1$ is extended to $T_\alpha$ by adjoining quantifier-guarded transfinite induction $\mathrm{TI}(\prec_\alpha)$ over an explicit primitive-recursive ordinal notation system $(\mathcal{O}_{\mathrm{rec}}, \prec_\alpha)$ whose every descending step terminates finitely at base natural numbers.
+
+---
+
+## 5.2 Supplement to the Systemic Impact Map (Domains 8–12)
+
+### 8. Category Theory, Homological Algebra, and Algebraic Geometry — [Reorganized Without Universes or Choice]
+
+- **Preserved & Reorganized:** Functorial algebra, finite simplicial/Čech cohomology, constructive sheaf gluing over finite §3.3 covers, Hilbert's Basis Theorem, and dynamical Nullstellensatz over constructive Zariski lattices $\mathcal{L}(R)$.
+- **Abolished:** Grothendieck inaccessible-cardinal universes, Zorn's-lemma maximal/prime ideal existence without radical witnesses, and non-constructive injective resolutions.
+
+### 9. Sobolev PDEs and Functional Analysis — [Full Variational & Spectral Theory Preserved]
+
+- **Preserved & Extended:** Point-free Sobolev spaces $W^{k,p}_{\mathrm{eff}}(\Omega)$ and $H^s_{\mathrm{eff}}(\Omega)$, Lax–Milgram elliptic solvers, Galerkin energy estimates for Navier–Stokes / hyperbolic systems, Rellich–Kondrachov precompactness, and separable constructive Hahn–Banach separation.
+- **Abolished:** Pointwise a.e. measurable equivalence classes, Banach–Alaoglu ultrafilter weak-$\ast$ compactness on non-separable duals, and non-constructive Hahn–Banach extensions ($\perp$).
+
+### 10. Fractal Geometry, Chaos, and Multi-Scale Turbulence — [Reorganized as Finite-Scale Processes]
+
+- **Preserved & Reorganized:** Self-similar iterated function processes (Cantor, Koch, Sierpiński stages), Minkowski–Bouligand scaling dimensions $s \in \mathbb{R}_{\mathrm{eff}}$, multifractal scaling spectra in turbulence, and Lyapunov instability bounds on finite-precision interval trajectories.
+- **Abolished:** Completed uncountable Cantor dust sets and non-constructive Hausdorff outer-measure infima over arbitrary point-set covers ($\perp$).
+
+### 11. Stochastic Calculus, Statistical Physics, and Quantitative Finance — [Finite-Grid & Fokker–Planck Alignment]
+
+- **Preserved & Reorganized:** Brownian motion, Itô's formula, Euler–Maruyama / Milstein / Wong–Zakai SDE schemes with explicit $L^2$ convergence moduli, Feynman–Kac PDE duality, Fokker–Planck density evolution, and Black–Scholes / martingale pricing over positive-width price-time intervals.
+- **Abolished:** Uncountable path-space Wiener measures, single-trajectory probability-$0$ extraction, and non-measurable stopping times ($\perp$).
+
+### 12. Proof Theory and Structural Combinatorics — [Grounded Ordinal Induction Hierarchy]
+
+- **Preserved & Extended:** Ramsey theory, Goodstein sequences, Kruskal's tree theorem, and graph minor well-quasi-ordering via explicit grounded ordinal-notation extensions $T_1 \subsetneq T_\alpha$ preserving 100% $\mathcal{L}_{\mathrm{PA}}$ truth soundness.
+- **Abolished:** Reification of set-theoretic transfinite ordinals ($\omega_1, \Omega$) as completed entities ($\perp$).
+
+---
+
+## 5.3 Explicit Formal Definitions (D10–D14) and Verification Lemmas (L6–L10)
+
+### 5.3.1 Explicit Definitions Extending System $T$ (D10–D14)
+
+Definitions D10–D13 are pure explicit definitions and formula schemas inside unaltered first-order $\mathrm{PA}$ ($T_1$), while D14 defines the grounded open-ended proof hierarchy $T_\alpha$ over $\mathcal{L}_{\mathrm{PA}}$.
+
+#### D10 (Open-Ended Category Schemas and Constructive Zariski Lattices)
+
+1. An **Effective Category Schema** $\mathbf{C}$ is a quadruple of $\mathcal{L}_{\mathrm{PA}}$ formulas $(\mathrm{Obj}_{\mathbf{C}}, \mathrm{Hom}_{\mathbf{C}}, \mathrm{id}_{\mathbf{C}}, \circ_{\mathbf{C}})$ satisfying associativity and identity equivalences on valid codes without quantifying over a completed set of all categories.
+
+2. For an effective commutative ring $R = (D_R, +_R, \cdot_R, 0_R, 1_R)$, a **Zariski Region** $U \in \mathcal{L}(R)$ is coded as a finite list $[a_1, \dots, a_m]$ ($a_i \in D_R$) representing $\bigvee_{i=1}^m D(a_i)$, with inclusion defined purely in $\mathcal{L}_{\mathrm{PA}}$ by:
+
+   $$
+   [c] \le_{\mathcal{L}(R)} [a_1, \dots, a_m] :\equiv \exists k \ge 1\ \exists x_1, \dots, x_m \in D_R\ \Bigl( c^k =_R \sum_{i=1}^m x_i \cdot_R a_i \Bigr)
+   $$
+
+#### D11 (Modulated Point-Free Sobolev Processes $W^{k,p}_{\mathrm{eff}}(\Omega)$)
+
+For $k \in \mathbb{N}$, $p \in \lbrace 1, 2 \rbrace$ (or rational $p \ge 1$), and primitive region $\Omega \in I_d$, a pair $u = \langle e_f, m_f \rangle$ satisfies $u \in W^{k,p}_{\mathrm{eff}}(\Omega)$ iff $\mathrm{Tot}(e_f) \land \mathrm{Tot}(m_f)$, each $\varphi_{e_f}(i) \in C^\infty_{\mathrm{eff}}(\Omega)$, and
+
+$$
+\forall r \ge 1\ \forall i, j \ge \varphi_{m_f}(r)\ \Biggl( \sum_{|\alpha| \le k} \mathrm{Int}_\Omega\bigl(|\partial^\alpha f_i - \partial^\alpha f_j|^p\bigr) <_R \frac{1}{r^p} \Biggr)
+$$
+
+with Sobolev equality $u =_{W^{k,p}} v :\equiv \forall |\alpha| \le k,\ \lim_{n\to\infty} \mathrm{Int}_\Omega(|\partial^\alpha f_n - \partial^\alpha g_n|^p) =_R 0$.
+
+#### D12 (Multi-Scale Fractal Processes and Scaling Content)
+
+A **Fractal Process** in ambient dimension $d$ is a triple $\mathcal{F} = \langle e_E, e_\varepsilon, m_{\mathcal{F}} \rangle$ generating finite primitive-figure unions $E_n \in I_d$ and positive rationals $\varepsilon_n \to 0^+$. Covering count $N_{\varepsilon_n}(E_n)$ is the minimal number of coordinate $\varepsilon_n$-grid boxes meeting $E_n$ by positive $\mu_d$-measure. Whenever $\langle e_E, e_\varepsilon, m_{\mathcal{F}} \rangle$ modulates the Cauchy convergence of $s_n := \frac{\ln N_{\varepsilon_n}(E_n)}{\ln(1/\varepsilon_n)}$, its **Scaling Dimension** is $s(\mathcal{F}) := \lim_{n\to\infty} s_n \in \mathbb{R}_{\mathrm{eff}}$, and its **$s$-Scaling Content** (when modulated) is $\mu_s(\mathcal{F}) := \lim_{n\to\infty} \varepsilon_n^{s(\mathcal{F})} N_{\varepsilon_n}(E_n) \in \mathbb{R}_{\mathrm{eff}}$.
+
+#### D13 (Finite-Grid Stochastic Processes and Cylinder-Interval Limits)
+
+On $I(0, T)$ with dyadic step $\Delta t_n := T \cdot 2^{-n}$, an **Effective Diffusion Process** $X = \langle e_{\mathrm{law}}, m_X \rangle$ specifies at stage $n$ a finite discrete probability law $\mathbb{P}_n$ over piecewise-smooth trajectories $X^{(n)} \in C^\infty_{\mathrm{eff}}$-grid paths.
+
+1. For any smooth observable $\Phi \in C^\infty_{\mathrm{eff}}(\mathbb{R}^m)$ and rational times $0 < t_1 < \dots < t_m \le T$, $\mathrm{Exp}_X(\Phi; t_1, \dots, t_m) := \lim_{n\to\infty} \mathbb{E}_n[\Phi(X^{(n)}_{t_1}, \dots, X^{(n)}_{t_m})] \in \mathbb{R}_{\mathrm{eff}}$ via built-in modulus $m_X$.
+
+2. For a positive-measure cylinder region $\mathcal{C} = \prod_{j=1}^m I(a_j, b_j)$ satisfying uniform boundary non-concentration ($\mathbb{P}_n(\partial_\delta \mathcal{C}) \le C\delta$), the interval event probability is $\mathbb{P}_X(\mathcal{C}) := \lim_{n\to\infty} \mathbb{P}_n(X^{(n)} \in \mathcal{C}) \in \mathbb{R}_{\mathrm{eff}}$. Bare singleton events $\lbrace X_t = x_0 \rbrace$ fail the primitive-figure sort guard ($\perp$).
+
+#### D14 (Grounded Recursive Ordinal Hierarchy $T_\alpha$)
+
+Let $(\mathcal{O}_{\mathrm{rec}}, \prec)$ be a primitive-recursive ordinal notation system coded in $\mathbb{N}$ whose fundamental reductions terminate finitely at $0$. While base System $T = T_1$ has proof strength $\mathrm{PA}$ ($\varepsilon_0$), for any fixed grounded notation $\alpha \in \mathcal{O}_{\mathrm{rec}}$ above $\varepsilon_0$, the extended finite axiom system $T_\alpha$ adjoins to $T_1$ the grounded induction schema $\mathrm{TI}(\prec_\alpha, \varphi)$ for guarded $\mathcal{L}_{\mathrm{PA}}$ formulas $\varphi$:
+
+$$
+\Bigl(\forall \beta \prec \alpha\, \bigl[(\forall \gamma \prec \beta\, \varphi(\gamma)) \to \varphi(\beta)\bigr]\Bigr) \longrightarrow \forall \beta \prec \alpha\, \varphi(\beta)
+$$
+
+---
+
+### 5.3.2 Extended Consistency Theorem and Faithfulness Lemmas (L6–L10)
+
+#### Theorem B [Conservativity of Extended System $T_1^+$ over $\mathrm{PA}$ and Truth Soundness of $T_\alpha$]
+
+1. **Complete $\mathrm{PA}$-Conservativity of $T_1^+ := T_1 + (\mathrm{D10}\text{–}\mathrm{D13})$:** Because D10–D13 introduce exclusively explicit $\mathcal{L}_{\mathrm{PA}}$-definable predicates and guarded schemas without reflection or set-existence axioms, $\mathrm{PRA}$ proves $\mathrm{Con}(T_1^+) \iff \mathrm{Con}(\mathrm{PA})$, and $T_1^+$ proves the exact same pure $\mathcal{L}_{\mathrm{PA}}$ sentences as $\mathrm{PA}$.
+
+2. **Arithmetic Soundness of Open-Ended Extensions $T_\alpha$ (D14):** For every grounded recursive notation $\alpha \in \mathcal{O}_{\mathrm{rec}}$, every closed $\mathcal{L}_{\mathrm{PA}}$ sentence provable in $T_\alpha$ holds in the §0.3 Grounded Arithmetic Truth Layer without invoking transfinite sets or dynamic self-reference. $\blacksquare$
+
+#### Extended Domain Faithfulness Lemmas (L6–L9 Proved in $\mathrm{PA}$; L10 in $T_\alpha$)
+
+- **Lemma L6 [Constructive Zariski Coherence and Dynamical Nullstellensatz]:** Inside $\mathrm{PA}$, D10 defines a distributive lattice $\mathcal{L}(R)$ in which every Zariski cover of $\mathbf{1}_R = [1_R]$ admits a finite partition-of-unity witness $\sum_{i=1}^m x_i a_i =_R 1_R$, and Hilbert's Nullstellensatz over effective algebraically closed fields holds via quantifier-free polynomial resultant bounds without Zorn's Lemma.
+
+- **Lemma L7 [Modulated Completeness of $W^{k,p}_{\mathrm{eff}}(\Omega)$ and Lax–Milgram Solvability]:** For any modulated Cauchy sequence $\langle E_u, M_u \rangle$ in $W^{k,p}_{\mathrm{eff}}(\Omega)$, the diagonal smooth process $h_r := f^{(E_u(2r))}_{\varphi_{m_{E_u(2r)}}(2r)} \in C^\infty_{\mathrm{eff}}(\Omega)$ belongs to $W^{k,p}_{\mathrm{eff}}(\Omega)$ and converges to the sequence in $W^{k,p}$-norm. For $p=2$, uniformly coercive bounded bilinear forms on $W^{1,2}_{\mathrm{eff},0}(\Omega)$ admit unique effective weak solutions via modulated Riesz–Galerkin projection.
+
+- **Lemma L8 [Decoupling of Ambient Measure ($0$) and Positive Fractal Scaling Content ($>0$)]:** For the finite-stage middle-third Cantor segment process $C_n \in I_1$ ($2^n$ primitive segments of length $3^{-n}$ at resolution $\varepsilon_n = 3^{-n}$), $\mathrm{PA}$ proves simultaneously that:
+  1. Every rational or effective real outside the finite-stage endpoints can be expelled or analyzed without reifying a completed dust set $C_\infty$, with ambient length $\lim_{n\to\infty}\mu_1(C_n) = \lim_{n\to\infty}(2/3)^n =_R 0$; and
+  2. Under D12 scaling comparison, $s(C) =_R \frac{\ln 2}{\ln 3} \in \mathbb{R}_{\mathrm{eff}}$ and $\mu_s(C) =_R 1 >_R 0$ (likewise $s(K) =_R \frac{\ln 4}{\ln 3}$ for the planar Koch neighborhood process).
+
+- **Lemma L9 [Quantitative Itô–Euler Convergence and Fokker–Planck Conservation]:** For Lipschitz-smooth coefficients $b, \sigma \in C^\infty_{\mathrm{eff}}$ with polynomial growth bounds, the dyadic Euler–Maruyama / Wong–Zakai grid process $X^{(n)}$ satisfies D13 with explicit weak error $|\mathbb{E}_n[\Phi(X^{(n)}_T)] - u(0, x_0)| \le_R C_\Phi \cdot 2^{-n}$ against the smooth Kolmogorov backward PDE solution $u$, while preserving total probability $\mathrm{Int}_{\mathbb{R}^d}(p_t) =_R 1$ in $L^1_{\mathrm{eff}}$.
+
+- **Lemma L10 [Finitary Combinatorial Resolution in $T_\alpha$]:** Extending $T_1$ to $T_{\varepsilon_0^+ / \vartheta(\Omega^\omega)}$ via D14 proves termination of Goodstein sequences and finite Kruskal tree embeddings purely over natural-number codes while retaining full §1.1 immunity against dynamic self-referential paradoxes ($\perp$).
+
+---
+
+## 5.4 Precision Technical Refinements for Parts I–IV (Patch Notes R1–R4)
+
+To render Parts I–IV completely airtight against technical edge-case objections in computable analysis and formal proof assistants (Lean 4), the following four precision clauses govern the reading of Parts I–IV:
+
+- **R1 [Representation-Independent Termination of Total-List Diagonalization — Refining Rationale 1.2]:** Because radix digit extraction is discontinuous on Cauchy reals at rational boundaries ($0.500\dots$ vs. $0.499\dots$), diagonalization in computable analysis is canonically formulated via **nested rational avoidance intervals** (given rule $k$, invoke its approximation $q_k := \varphi_{e_k}(\varphi_{m_k}(4 \cdot 3^k))$ and select a closed subinterval of width $3^{-k}$ strictly separated from $q_k$ by $\ge 3^{-k}$). Applied to the total list of algorithm pairs, evaluating row $k$ of the diagonal interval generator still invokes $\varphi_{e_k}$ and $\varphi_{m_k}$ on its own index $k$, entering the exact same non-terminating regress ($\perp$). Thus, primary termination at row $k$ is completely independent of decimal or Cauchy representation.
+
+- **R2 [Strict Categorical Unification of Point-Sets in Measure and Probability — Refining Pillar 4 & §5.3]:** In both geometry (§3) and continuum probability (§5.3), bare point-sets carry **neither** measure **nor** probability ($\mu_d(S) = \perp$ and $\mathbb{P}(S) = \perp$ for point-sets $S$). The numerical value $0$ arises identically in both domains exclusively as the **limit of shrinking positive-width primitive figures**: $\lim_{n\to\infty}\mu_1(I(x-\varepsilon_n, x+\varepsilon_n)) =_R 0$ and $\lim_{n\to\infty}\mathbb{P}(I(x-\varepsilon_n, x+\varepsilon_n)) =_R 0$ as $\varepsilon_n \to 0^+$.
+
+- **R3 [Explicit Inductive Clauses of the Guarded Translation $\iota$ — Refining D9]:** Following the Logic of Partial Terms ($\mathrm{LPT}$), the translation $\iota$ from System $T$ to $\mathcal{L}_{\mathrm{PA}}$ acts identically on pure $\mathcal{L}_{\mathrm{PA}}$ formulas and extends inductively to sorted formulas ($x : \mathcal{S}$, where $\mathcal{S} \in \lbrace \mathrm{Real}, \mathrm{Cont}, C^\infty_{\mathrm{eff}}, L^p_{\mathrm{eff}}, W^{k,p}_{\mathrm{eff}}, \mathrm{Adm} \rbrace$ with validity predicate $\mathrm{Val}_{\mathcal{S}}(x)$) by:
+  1. **Guarded Atom & Internal Negation:** $\iota(P(t)) :\equiv \mathrm{Val}_{\mathcal{S}}(t) \land P^{\ast}(t)$ and $\iota(\lnot_{\mathcal{S}} P(t)) :\equiv \mathrm{Val}_{\mathcal{S}}(t) \land \lnot P^{\ast}(t)$.
+  2. **Propositional Connectives:** $\iota(\Psi_1 \land \Psi_2) :\equiv \iota(\Psi_1) \land \iota(\Psi_2)$, $\iota(\Psi_1 \lor \Psi_2) :\equiv \iota(\Psi_1) \lor \iota(\Psi_2)$, and $\iota(\Psi_1 \to \Psi_2) :\equiv \iota(\Psi_1) \to \iota(\Psi_2)$.
+  3. **Relativized Sorted Quantifiers:** $\iota(\forall x : \mathcal{S},\ \Psi(x)) :\equiv \forall x\,\bigl(\mathrm{Val}_{\mathcal{S}}(x) \to \iota(\Psi(x))\bigr)$ and $\iota(\exists x : \mathcal{S},\ \Psi(x)) :\equiv \exists x\,\bigl(\mathrm{Val}_{\mathcal{S}}(x) \land \iota(\Psi(x))\bigr)$.
+
+- **R4 [Modulated Completeness and Uniform-to-Cover Bridge — Refining D6 & Lemma L5(a)]:**
+  1. In Lemma L5(a) (and L7), completeness of $L^p_{\mathrm{eff}}(\Omega)$ holds with respect to **modulated** Cauchy sequences $\langle E_u, M_u \rangle$ (mirroring §0.2/D2 and excluding unmodulated Specker-type sequences).
+  2. Because every function in the closed analytic and $C^\infty_{\mathrm{eff}}$ classes (§4.2) carries an explicit positive convergence radius $R > 0$ or uniform modulus of continuity on $I(a, b)$ as built-in data, subdividing $I(a, b)$ into $m > (b-a)/\delta$ equal pieces with rational margins $\eta = \delta/4$ constructively produces a finite D6 point-free overlapping chain without invoking non-constructive Heine–Borel König-tree compactness.
