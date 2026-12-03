@@ -1,19 +1,5 @@
-# math_project
+#역설 없는 수학의 논리적 기초
 
-## GitHub configuration
-
-To set up your new GitHub repository, follow these steps:
-
-* Under your repository name, click **Settings**.
-* In the **Actions** section of the sidebar, click "General".
-* Check the box **Allow GitHub Actions to create and approve pull requests**.
-* Click the **Pages** section of the settings sidebar.
-* In the **Source** dropdown menu, select "GitHub Actions".
-
-After following the steps above, you can remove this section from the README file.
-
-
-유한한 규칙과 연속체에 관한 수학 철학
 1. 논리의 맞고 틀림과 잘못된 공리에 대하여
 세상에는 맞는 것과 틀린 것이 분명히 있다. 어떤 공리 체계를 가져다 쓰느냐에 따라 같은 논리가 맞기도 하고 틀리기도 할 수는 없다. 만약 공리 체계에 따라 결론이 달라진다면, 그 논증 자체는 여전히 맞거나 틀리거나 둘 중 하나일 뿐이고, 거기에 어긋나는 쪽이 틀린 공리 체계인 것이다. 컴퓨터 형식 검증기가 어떤 정리를 무결하게 통과시켰다는 사실 역시, 정해준 기호 규칙 안에서 글자 변형이 어긋나지 않았음을 뜻할 뿐 그 전제나 해석이 참임을 보증하지는 않는다.
 
